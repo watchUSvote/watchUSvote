@@ -1,7 +1,79 @@
 {
-  "fetched_at": "2026-11-29T13:56:50.744108+00:00",
+  "fetched_at": "2026-11-30T16:30:20.850684+00:00",
   "bills": [
     {
+      "id": "HR.3285",
+      "title": "Student Loan Marriage Penalty Elimination Act of 2025",
+      "date": "2025-05-08",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "WI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/3285?format=json"
+    },
+    {
+      "id": "S.921",
+      "title": "Tyler’s Law",
+      "date": "2026-03-24",
+      "latest_action": "Held at the desk.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Sen. Banks, Jim [R-IN]",
+      "sponsor_party": "R",
+      "sponsor_state": "IN",
+      "url": "https://api.congress.gov/v3/bill/119/s/921?format=json"
+    },
+    {
+      "id": "S.2629",
+      "title": "Taxpayer Notification and Privacy Act of 2025",
+      "date": "2025-07-31",
+      "latest_action": "Read twice and referred to the Committee on Finance. (text: CR S5000)",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Sen. Barrasso, John [R-WY]",
+      "sponsor_party": "R",
+      "sponsor_state": "WY",
+      "url": "https://api.congress.gov/v3/bill/119/s/2629?format=json"
+    },
+    {
+      "id": "HR.4464",
+      "title": "Preventive Health Savings Act",
+      "date": "2026-11-19",
+      "latest_action": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Obernolte, Jay [R-CA-23]",
+      "sponsor_party": "R",
+      "sponsor_state": "CA",
+      "url": "https://api.congress.gov/v3/bill/119/hr/4464?format=json"
+    },
+    {
+      "id": "HR.4128",
+      "title": "CIRCUIT Act",
+      "date": "2025-06-25",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Fry, Russell [R-SC-7]",
+      "sponsor_party": "R",
+      "sponsor_state": "SC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/4128?format=json"
+    },
+    {
+      "id": "HR.2224",
+      "title": "Tar Sands Tax Loophole Elimination Act",
+      "date": "2025-03-18",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Schakowsky, Janice D. [D-IL-9]",
+      "sponsor_party": "D",
+      "sponsor_state": "IL",
+      "url": "https://api.congress.gov/v3/bill/119/hr/2224?format=json"
+    },
+    {
       "id": "HR.8801",
       "title": "DC ROADS Act",
       "date": "2026-11-17",
@@ -12,30 +84,6 @@
       "sponsor_party": "R",
       "sponsor_state": "PA",
       "url": "https://api.congress.gov/v3/bill/119/hr/8801?format=json"
-    },
-    {
-      "id": "HR.9602",
-      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Baumgartner, Michael [R-WA-5]",
-      "sponsor_party": "R",
-      "sponsor_state": "WA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9602?format=json"
-    },
-    {
-      "id": "HR.9605",
-      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-      "date": "2026-11-05",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 767.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
-      "sponsor_party": "R",
-      "sponsor_state": "WI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9605?format=json"
     },
     {
       "id": "HR.9604",
@@ -50,16 +98,28 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9604?format=json"
     },
     {
-      "id": "HR.9603",
-      "title": "Less Bureaucracy, Better International Education Oversight Act",
+      "id": "HR.9608",
+      "title": "Less Bureaucracy, Better Family Engagement Act",
+      "date": "2026-11-17",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 775.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Miller, Mary E. [R-IL-15]",
+      "sponsor_party": "R",
+      "sponsor_state": "IL",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9608?format=json"
+    },
+    {
+      "id": "HR.9606",
+      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
       "date": "2026-07-15",
       "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
       "status": "reported_from_committee",
       "chamber": "House",
-      "sponsor": "Rep. Wilson, Joe [R-SC-2]",
+      "sponsor": "Rep. Onder, Robert F. [R-MO-3]",
       "sponsor_party": "R",
-      "sponsor_state": "SC",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9603?format=json"
+      "sponsor_state": "MO",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9606?format=json"
     },
     {
       "id": "HR.9609",
@@ -74,6 +134,30 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9609?format=json"
     },
     {
+      "id": "HR.7147",
+      "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+      "date": "2026-04-30",
+      "latest_action": "Became Public Law No: 119-86.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Cole, Tom [R-OK-4]",
+      "sponsor_party": "R",
+      "sponsor_state": "OK",
+      "url": "https://api.congress.gov/v3/bill/119/hr/7147?format=json"
+    },
+    {
+      "id": "HR.9603",
+      "title": "Less Bureaucracy, Better International Education Oversight Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Wilson, Joe [R-SC-2]",
+      "sponsor_party": "R",
+      "sponsor_state": "SC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9603?format=json"
+    },
+    {
       "id": "HR.9607",
       "title": "Less Bureaucracy, Better Workforce Development Act",
       "date": "2026-11-17",
@@ -84,18 +168,6 @@
       "sponsor_party": "R",
       "sponsor_state": "MI",
       "url": "https://api.congress.gov/v3/bill/119/hr/9607?format=json"
-    },
-    {
-      "id": "HR.7148",
-      "title": "Consolidated Appropriations Act, 2026",
-      "date": "2026-02-03",
-      "latest_action": "Became Public Law No: 119-75.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Cole, Tom [R-OK-4]",
-      "sponsor_party": "R",
-      "sponsor_state": "OK",
-      "url": "https://api.congress.gov/v3/bill/119/hr/7148?format=json"
     },
     {
       "id": "HR.9610",
@@ -110,6 +182,30 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9610?format=json"
     },
     {
+      "id": "HR.9605",
+      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+      "date": "2026-11-05",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 767.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "WI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9605?format=json"
+    },
+    {
+      "id": "HR.7148",
+      "title": "Consolidated Appropriations Act, 2026",
+      "date": "2026-02-03",
+      "latest_action": "Became Public Law No: 119-75.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Cole, Tom [R-OK-4]",
+      "sponsor_party": "R",
+      "sponsor_state": "OK",
+      "url": "https://api.congress.gov/v3/bill/119/hr/7148?format=json"
+    },
+    {
       "id": "HR.9611",
       "title": "Less Bureaucracy, Better Higher Education Act",
       "date": "2026-07-15",
@@ -122,40 +218,16 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9611?format=json"
     },
     {
-      "id": "HR.9608",
-      "title": "Less Bureaucracy, Better Family Engagement Act",
-      "date": "2026-11-17",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 775.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Miller, Mary E. [R-IL-15]",
-      "sponsor_party": "R",
-      "sponsor_state": "IL",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9608?format=json"
-    },
-    {
-      "id": "HR.7147",
-      "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
-      "date": "2026-04-30",
-      "latest_action": "Became Public Law No: 119-86.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Cole, Tom [R-OK-4]",
-      "sponsor_party": "R",
-      "sponsor_state": "OK",
-      "url": "https://api.congress.gov/v3/bill/119/hr/7147?format=json"
-    },
-    {
-      "id": "HR.9606",
-      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+      "id": "HR.9602",
+      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
       "date": "2026-07-15",
       "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
       "status": "reported_from_committee",
       "chamber": "House",
-      "sponsor": "Rep. Onder, Robert F. [R-MO-3]",
+      "sponsor": "Rep. Baumgartner, Michael [R-WA-5]",
       "sponsor_party": "R",
-      "sponsor_state": "MO",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9606?format=json"
+      "sponsor_state": "WA",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9602?format=json"
     },
     {
       "id": "S.4802",
@@ -218,18 +290,6 @@
       "url": "https://api.congress.gov/v3/bill/119/hres/1675?format=json"
     },
     {
-      "id": "HR.4173",
-      "title": "Preventing Pretrial Gun Purchases Act",
-      "date": "2025-06-26",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Goldman, Daniel S. [D-NY-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "NY",
-      "url": "https://api.congress.gov/v3/bill/119/hr/4173?format=json"
-    },
-    {
       "id": "HR.5434",
       "title": "988 LGBTQ+ Youth Access Act of 2025",
       "date": "2025-09-17",
@@ -240,6 +300,18 @@
       "sponsor_party": "D",
       "sponsor_state": "IL",
       "url": "https://api.congress.gov/v3/bill/119/hr/5434?format=json"
+    },
+    {
+      "id": "HR.4173",
+      "title": "Preventing Pretrial Gun Purchases Act",
+      "date": "2025-06-26",
+      "latest_action": "Referred to the House Committee on the Judiciary.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Goldman, Daniel S. [D-NY-10]",
+      "sponsor_party": "D",
+      "sponsor_state": "NY",
+      "url": "https://api.congress.gov/v3/bill/119/hr/4173?format=json"
     },
     {
       "id": "HR.9795",
@@ -290,76 +362,76 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9350?format=json"
     },
     {
-      "id": "HR.11123",
-      "title": "Enhancing Oversight to End Discrimination in Policing Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
+      "id": "HR.3285",
+      "title": "Student Loan Marriage Penalty Elimination Act of 2025",
+      "date": "2025-05-08",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
       "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Strickland, Marilyn [D-WA-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "WA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11123?format=json"
+      "chamber": "Senate",
+      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "WI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/3285?format=json"
     },
     {
-      "id": "HR.11127",
-      "title": "Cyber Resilience for Critical Infrastructure Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "id": "S.921",
+      "title": "Tyler’s Law",
+      "date": "2026-03-24",
+      "latest_action": "Held at the desk.",
       "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Whitesides, George [D-CA-27]",
-      "sponsor_party": "D",
+      "chamber": "Senate",
+      "sponsor": "Sen. Banks, Jim [R-IN]",
+      "sponsor_party": "R",
+      "sponsor_state": "IN",
+      "url": "https://api.congress.gov/v3/bill/119/s/921?format=json"
+    },
+    {
+      "id": "S.2629",
+      "title": "Taxpayer Notification and Privacy Act of 2025",
+      "date": "2025-07-31",
+      "latest_action": "Read twice and referred to the Committee on Finance. (text: CR S5000)",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Sen. Barrasso, John [R-WY]",
+      "sponsor_party": "R",
+      "sponsor_state": "WY",
+      "url": "https://api.congress.gov/v3/bill/119/s/2629?format=json"
+    },
+    {
+      "id": "HR.4464",
+      "title": "Preventive Health Savings Act",
+      "date": "2026-11-19",
+      "latest_action": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Obernolte, Jay [R-CA-23]",
+      "sponsor_party": "R",
       "sponsor_state": "CA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11127?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/4464?format=json"
     },
     {
-      "id": "HR.11124",
-      "title": "PROTECT Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "id": "HR.4128",
+      "title": "CIRCUIT Act",
+      "date": "2025-06-25",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
       "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Thanedar, Shri [D-MI-13]",
-      "sponsor_party": "D",
-      "sponsor_state": "MI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11124?format=json"
+      "chamber": "Senate",
+      "sponsor": "Rep. Fry, Russell [R-SC-7]",
+      "sponsor_party": "R",
+      "sponsor_state": "SC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/4128?format=json"
     },
     {
-      "id": "HR.11125",
-      "title": "Transboundary Groundwater Research and Mapping Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Natural Resources.",
+      "id": "HR.2224",
+      "title": "Tar Sands Tax Loophole Elimination Act",
+      "date": "2025-03-18",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
       "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Vargas, Juan [D-CA-52]",
+      "chamber": "Senate",
+      "sponsor": "Rep. Schakowsky, Janice D. [D-IL-9]",
       "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11125?format=json"
-    },
-    {
-      "id": "HR.11126",
-      "title": "Families Fly Together Act of 2026",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Vindman, Eugene Simon [D-VA-7]",
-      "sponsor_party": "D",
-      "sponsor_state": "VA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11126?format=json"
-    },
-    {
-      "id": "HR.11122",
-      "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Soto, Darren [D-FL-9]",
-      "sponsor_party": "D",
-      "sponsor_state": "FL",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11122?format=json"
+      "sponsor_state": "IL",
+      "url": "https://api.congress.gov/v3/bill/119/hr/2224?format=json"
     },
     {
       "id": "HR.8801",
@@ -374,30 +446,6 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/8801?format=json"
     },
     {
-      "id": "HR.9602",
-      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Baumgartner, Michael [R-WA-5]",
-      "sponsor_party": "R",
-      "sponsor_state": "WA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9602?format=json"
-    },
-    {
-      "id": "HR.9605",
-      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-      "date": "2026-11-05",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 767.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
-      "sponsor_party": "R",
-      "sponsor_state": "WI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9605?format=json"
-    },
-    {
       "id": "HR.9604",
       "title": "Less Bureaucracy, Better Tribal Education Act",
       "date": "2026-07-15",
@@ -408,78 +456,6 @@
       "sponsor_party": "R",
       "sponsor_state": "UT",
       "url": "https://api.congress.gov/v3/bill/119/hr/9604?format=json"
-    },
-    {
-      "id": "HR.9603",
-      "title": "Less Bureaucracy, Better International Education Oversight Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Wilson, Joe [R-SC-2]",
-      "sponsor_party": "R",
-      "sponsor_state": "SC",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9603?format=json"
-    },
-    {
-      "id": "HR.9609",
-      "title": "Less Bureaucracy, Better Student Aid Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Walberg, Tim [R-MI-5]",
-      "sponsor_party": "R",
-      "sponsor_state": "MI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9609?format=json"
-    },
-    {
-      "id": "HR.9607",
-      "title": "Less Bureaucracy, Better Workforce Development Act",
-      "date": "2026-11-17",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 776.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Walberg, Tim [R-MI-5]",
-      "sponsor_party": "R",
-      "sponsor_state": "MI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9607?format=json"
-    },
-    {
-      "id": "HR.7148",
-      "title": "Consolidated Appropriations Act, 2026",
-      "date": "2026-02-03",
-      "latest_action": "Became Public Law No: 119-75.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Cole, Tom [R-OK-4]",
-      "sponsor_party": "R",
-      "sponsor_state": "OK",
-      "url": "https://api.congress.gov/v3/bill/119/hr/7148?format=json"
-    },
-    {
-      "id": "HR.9610",
-      "title": "Less Bureaucracy, Better K–12 Education Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Harris, Mark [R-NC-8]",
-      "sponsor_party": "R",
-      "sponsor_state": "NC",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9610?format=json"
-    },
-    {
-      "id": "HR.9611",
-      "title": "Less Bureaucracy, Better Higher Education Act",
-      "date": "2026-07-15",
-      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Harris, Mark [R-NC-8]",
-      "sponsor_party": "R",
-      "sponsor_state": "NC",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9611?format=json"
     },
     {
       "id": "HR.9608",
@@ -494,6 +470,30 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/9608?format=json"
     },
     {
+      "id": "HR.9606",
+      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Onder, Robert F. [R-MO-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "MO",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9606?format=json"
+    },
+    {
+      "id": "HR.9609",
+      "title": "Less Bureaucracy, Better Student Aid Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Walberg, Tim [R-MI-5]",
+      "sponsor_party": "R",
+      "sponsor_state": "MI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9609?format=json"
+    },
+    {
       "id": "HR.7147",
       "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
       "date": "2026-04-30",
@@ -506,16 +506,88 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/7147?format=json"
     },
     {
-      "id": "HR.9606",
-      "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
+      "id": "HR.9603",
+      "title": "Less Bureaucracy, Better International Education Oversight Act",
       "date": "2026-07-15",
       "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
       "status": "reported_from_committee",
       "chamber": "Senate",
-      "sponsor": "Rep. Onder, Robert F. [R-MO-3]",
+      "sponsor": "Rep. Wilson, Joe [R-SC-2]",
       "sponsor_party": "R",
-      "sponsor_state": "MO",
-      "url": "https://api.congress.gov/v3/bill/119/hr/9606?format=json"
+      "sponsor_state": "SC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9603?format=json"
+    },
+    {
+      "id": "HR.9607",
+      "title": "Less Bureaucracy, Better Workforce Development Act",
+      "date": "2026-11-17",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 776.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Walberg, Tim [R-MI-5]",
+      "sponsor_party": "R",
+      "sponsor_state": "MI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9607?format=json"
+    },
+    {
+      "id": "HR.9610",
+      "title": "Less Bureaucracy, Better K–12 Education Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Harris, Mark [R-NC-8]",
+      "sponsor_party": "R",
+      "sponsor_state": "NC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9610?format=json"
+    },
+    {
+      "id": "HR.9605",
+      "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+      "date": "2026-11-05",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 767.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Grothman, Glenn [R-WI-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "WI",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9605?format=json"
+    },
+    {
+      "id": "HR.7148",
+      "title": "Consolidated Appropriations Act, 2026",
+      "date": "2026-02-03",
+      "latest_action": "Became Public Law No: 119-75.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Cole, Tom [R-OK-4]",
+      "sponsor_party": "R",
+      "sponsor_state": "OK",
+      "url": "https://api.congress.gov/v3/bill/119/hr/7148?format=json"
+    },
+    {
+      "id": "HR.9611",
+      "title": "Less Bureaucracy, Better Higher Education Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Harris, Mark [R-NC-8]",
+      "sponsor_party": "R",
+      "sponsor_state": "NC",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9611?format=json"
+    },
+    {
+      "id": "HR.9602",
+      "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
+      "date": "2026-07-15",
+      "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Baumgartner, Michael [R-WA-5]",
+      "sponsor_party": "R",
+      "sponsor_state": "WA",
+      "url": "https://api.congress.gov/v3/bill/119/hr/9602?format=json"
     },
     {
       "id": "S.4802",
@@ -578,18 +650,6 @@
       "url": "https://api.congress.gov/v3/bill/119/hres/1675?format=json"
     },
     {
-      "id": "HR.4173",
-      "title": "Preventing Pretrial Gun Purchases Act",
-      "date": "2025-06-26",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Goldman, Daniel S. [D-NY-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "NY",
-      "url": "https://api.congress.gov/v3/bill/119/hr/4173?format=json"
-    },
-    {
       "id": "HR.5434",
       "title": "988 LGBTQ+ Youth Access Act of 2025",
       "date": "2025-09-17",
@@ -600,6 +660,18 @@
       "sponsor_party": "D",
       "sponsor_state": "IL",
       "url": "https://api.congress.gov/v3/bill/119/hr/5434?format=json"
+    },
+    {
+      "id": "HR.4173",
+      "title": "Preventing Pretrial Gun Purchases Act",
+      "date": "2025-06-26",
+      "latest_action": "Referred to the House Committee on the Judiciary.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Goldman, Daniel S. [D-NY-10]",
+      "sponsor_party": "D",
+      "sponsor_state": "NY",
+      "url": "https://api.congress.gov/v3/bill/119/hr/4173?format=json"
     },
     {
       "id": "HR.9795",
@@ -648,78 +720,6 @@
       "sponsor_party": "D",
       "sponsor_state": "NY",
       "url": "https://api.congress.gov/v3/bill/119/hr/9350?format=json"
-    },
-    {
-      "id": "HR.11123",
-      "title": "Enhancing Oversight to End Discrimination in Policing Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Strickland, Marilyn [D-WA-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "WA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11123?format=json"
-    },
-    {
-      "id": "HR.11127",
-      "title": "Cyber Resilience for Critical Infrastructure Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Whitesides, George [D-CA-27]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11127?format=json"
-    },
-    {
-      "id": "HR.11124",
-      "title": "PROTECT Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Thanedar, Shri [D-MI-13]",
-      "sponsor_party": "D",
-      "sponsor_state": "MI",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11124?format=json"
-    },
-    {
-      "id": "HR.11125",
-      "title": "Transboundary Groundwater Research and Mapping Act",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Natural Resources.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Vargas, Juan [D-CA-52]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11125?format=json"
-    },
-    {
-      "id": "HR.11126",
-      "title": "Families Fly Together Act of 2026",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Vindman, Eugene Simon [D-VA-7]",
-      "sponsor_party": "D",
-      "sponsor_state": "VA",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11126?format=json"
-    },
-    {
-      "id": "HR.11122",
-      "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
-      "date": "2026-11-19",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Soto, Darren [D-FL-9]",
-      "sponsor_party": "D",
-      "sponsor_state": "FL",
-      "url": "https://api.congress.gov/v3/bill/119/hr/11122?format=json"
     }
   ]
 }
