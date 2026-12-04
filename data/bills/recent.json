@@ -1,47 +1,748 @@
 {
-  "fetched_at": "2026-12-03T04:32:43.570269+00:00",
+  "fetched_at": "2026-12-04T05:43:38.718764+00:00",
   "bills": [
     {
-      "id": "S.4600",
-      "title": "South China Sea Strategy Act of 2026",
-      "date": "2026-12-01",
-      "latest_action": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
+      "id": "HR.4382",
+      "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
       "status": "active",
-      "sponsor": "Sen. Duckworth, Tammy [D-IL]",
+      "sponsor": "Rep. Sherman, Brad [D-CA-32]",
       "sponsor_party": "D",
-      "sponsor_state": "IL",
+      "sponsor_state": "CA",
       "cosponsors": [
         {
-          "name": "Sen. Curtis, John R. [R-UT]",
+          "name": "Rep. Lucas, Frank D. [R-OK-3]",
+          "party": "R",
+          "state": "OK"
+        },
+        {
+          "name": "Rep. Calvert, Ken [R-CA-41]",
+          "party": "R",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Moore, Blake D. [R-UT-1]",
           "party": "R",
           "state": "UT"
+        },
+        {
+          "name": "Rep. Bice, Stephanie I. [R-OK-5]",
+          "party": "R",
+          "state": "OK"
+        },
+        {
+          "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+          "party": "R",
+          "state": "PA"
+        },
+        {
+          "name": "Rep. Lynch, Stephen F. [D-MA-8]",
+          "party": "D",
+          "state": "MA"
+        },
+        {
+          "name": "Rep. Foster, Bill [D-IL-11]",
+          "party": "D",
+          "state": "IL"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/s/4600?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/4382?format=json"
     },
     {
-      "id": "HR.1669",
-      "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
-      "date": "2026-12-01",
-      "latest_action": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "id": "HR.3514",
+      "title": "Improving Seniors’ Timely Access to Care Act of 2026",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
       "status": "active",
-      "sponsor": "Rep. Cohen, Steve [D-TN-9]",
-      "sponsor_party": "D",
-      "sponsor_state": "TN",
+      "sponsor": "Rep. Kelly, Mike [R-PA-16]",
+      "sponsor_party": "R",
+      "sponsor_state": "PA",
       "cosponsors": [
         {
-          "name": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+          "name": "Rep. DelBene, Suzan K. [D-WA-1]",
+          "party": "D",
+          "state": "WA"
+        },
+        {
+          "name": "Rep. Joyce, John [R-PA-13]",
           "party": "R",
-          "state": "GA"
+          "state": "PA"
+        },
+        {
+          "name": "Rep. Bera, Ami [D-CA-6]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Van Duyne, Beth [R-TX-24]",
+          "party": "R",
+          "state": "TX"
+        },
+        {
+          "name": "Rep. Chu, Judy [D-CA-28]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Crenshaw, Dan [R-TX-2]",
+          "party": "R",
+          "state": "TX"
+        },
+        {
+          "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+          "party": "D",
+          "state": "NY"
+        },
+        {
+          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+          "party": "R",
+          "state": "NC"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/1669?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/3514?format=json"
+    },
+    {
+      "id": "HR.5267",
+      "title": "American Franchise Act",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Hern, Kevin [R-OK-1]",
+      "sponsor_party": "R",
+      "sponsor_state": "OK",
+      "cosponsors": [
+        {
+          "name": "Rep. Davis, Donald G. [D-NC-1]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Van Duyne, Beth [R-TX-24]",
+          "party": "R",
+          "state": "TX"
+        },
+        {
+          "name": "Rep. Scholten, Hillary J. [D-MI-3]",
+          "party": "D",
+          "state": "MI"
+        },
+        {
+          "name": "Rep. Edwards, Chuck [R-NC-11]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Costa, Jim [D-CA-21]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Alford, Mark [R-MO-4]",
+          "party": "R",
+          "state": "MO"
+        },
+        {
+          "name": "Rep. Gray, Adam [D-CA-13]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Pfluger, August [R-TX-11]",
+          "party": "R",
+          "state": "TX"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/5267?format=json"
+    },
+    {
+      "id": "HRES.1679",
+      "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Houchin, Erin [R-IN-9]",
+      "sponsor_party": "R",
+      "sponsor_state": "IN",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/1679?format=json"
+    },
+    {
+      "id": "HR.4449",
+      "title": "Advocating for Small Business Act",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Gonzalez, Vicente [D-TX-34]",
+      "sponsor_party": "D",
+      "sponsor_state": "TX",
+      "cosponsors": [
+        {
+          "name": "Rep. Garbarino, Andrew R. [R-NY-2]",
+          "party": "R",
+          "state": "NY"
+        },
+        {
+          "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+          "party": "R",
+          "state": "PA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/4449?format=json"
+    },
+    {
+      "id": "HR.3495",
+      "title": "Direct Seller and Real Estate Agent Harmonization Act",
+      "date": "2026-12-01",
+      "latest_action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+      "status": "active",
+      "sponsor": "Rep. Kiley, Kevin [R-CA-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "CA",
+      "cosponsors": [
+        {
+          "name": "Rep. Cuellar, Henry [D-TX-28]",
+          "party": "D",
+          "state": "TX"
+        },
+        {
+          "name": "Rep. Carbajal, Salud O. [D-CA-24]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
+          "party": "R",
+          "state": "NJ"
+        },
+        {
+          "name": "Rep. Fong, Vince [R-CA-20]",
+          "party": "R",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Suozzi, Thomas R. [D-NY-3]",
+          "party": "D",
+          "state": "NY"
+        },
+        {
+          "name": "Rep. Moore, Blake D. [R-UT-1]",
+          "party": "R",
+          "state": "UT"
+        },
+        {
+          "name": "Rep. Bergman, Jack [R-MI-1]",
+          "party": "R",
+          "state": "MI"
+        },
+        {
+          "name": "Rep. Moran, Nathaniel [R-TX-1]",
+          "party": "R",
+          "state": "TX"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/3495?format=json"
+    },
+    {
+      "id": "HR.1628",
+      "title": "761st Tank Battalion Congressional Gold Medal Act",
+      "date": "2026-12-02",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Palmer, Gary J. [R-AL-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "AL",
+      "cosponsors": [
+        {
+          "name": "Rep. Sewell, Terri A. [D-AL-7]",
+          "party": "D",
+          "state": "AL"
+        },
+        {
+          "name": "Rep. Estes, Ron [R-KS-4]",
+          "party": "R",
+          "state": "KS"
+        },
+        {
+          "name": "Rep. Bice, Stephanie I. [R-OK-5]",
+          "party": "R",
+          "state": "OK"
+        },
+        {
+          "name": "Rep. Dunn, Neal P. [R-FL-2]",
+          "party": "R",
+          "state": "FL"
+        },
+        {
+          "name": "Rep. Stauber, Pete [R-MN-8]",
+          "party": "R",
+          "state": "MN"
+        },
+        {
+          "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+          "party": "R",
+          "state": "IA"
+        },
+        {
+          "name": "Rep. Moore, Barry [R-AL-1]",
+          "party": "R",
+          "state": "AL"
+        },
+        {
+          "name": "Rep. Rulli, Michael A. [R-OH-6]",
+          "party": "R",
+          "state": "OH"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/1628?format=json"
+    },
+    {
+      "id": "HR.11194",
+      "title": "KEEP Medicaid Coverage Act of 2026",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "status": "active",
+      "sponsor": "Rep. Ruiz, Raul [D-CA-25]",
+      "sponsor_party": "D",
+      "sponsor_state": "CA",
+      "cosponsors": [
+        {
+          "name": "Rep. Schrier, Kim [D-WA-8]",
+          "party": "D",
+          "state": "WA"
+        },
+        {
+          "name": "Rep. Conaway, Herbert C. [D-NJ-3]",
+          "party": "D",
+          "state": "NJ"
+        },
+        {
+          "name": "Rep. Dexter, Maxine [D-OR-3]",
+          "party": "D",
+          "state": "OR"
+        },
+        {
+          "name": "Rep. Bera, Ami [D-CA-6]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Morrison, Kelly [D-MN-3]",
+          "party": "D",
+          "state": "MN"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11194?format=json"
+    },
+    {
+      "id": "HR.11193",
+      "title": "Patients Before Algorithms Act of 2026",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "status": "active",
+      "sponsor": "Rep. Menendez, Robert [D-NJ-8]",
+      "sponsor_party": "D",
+      "sponsor_state": "NJ",
+      "cosponsors": [
+        {
+          "name": "Rep. Chu, Judy [D-CA-28]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Landsman, Greg [D-OH-1]",
+          "party": "D",
+          "state": "OH"
+        },
+        {
+          "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+          "party": "D",
+          "state": "DC"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11193?format=json"
+    },
+    {
+      "id": "HR.11190",
+      "title": "Incentivizing Drug Innovation Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "status": "active",
+      "sponsor": "Rep. Auchincloss, Jake [D-MA-4]",
+      "sponsor_party": "D",
+      "sponsor_state": "MA",
+      "cosponsors": [
+        {
+          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Peters, Scott H. [D-CA-50]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+          "party": "R",
+          "state": "IA"
+        },
+        {
+          "name": "Rep. Davis, Donald G. [D-NC-1]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Dean, Madeleine [D-PA-4]",
+          "party": "D",
+          "state": "PA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11190?format=json"
+    },
+    {
+      "id": "S.5826",
+      "title": "Safe Guns, Safe Kids Act",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+      "status": "active",
+      "sponsor": "Sen. Slotkin, Elissa [D-MI]",
+      "sponsor_party": "D",
+      "sponsor_state": "MI",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5826?format=json"
+    },
+    {
+      "id": "HR.11178",
+      "title": "Powering America Act of 2026",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "status": "active",
+      "sponsor": "Rep. Kelly, Mike [R-PA-16]",
+      "sponsor_party": "R",
+      "sponsor_state": "PA",
+      "cosponsors": [
+        {
+          "name": "Rep. Beyer, Donald S. [D-VA-8]",
+          "party": "D",
+          "state": "VA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11178?format=json"
+    },
+    {
+      "id": "S.5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Armed Services.",
+      "status": "active",
+      "sponsor": "Sen. Slotkin, Elissa [D-MI]",
+      "sponsor_party": "D",
+      "sponsor_state": "MI",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5824?format=json"
+    },
+    {
+      "id": "HR.11198",
+      "title": "Medication Affordability and Patent Integrity Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "status": "active",
+      "sponsor": "Rep. Tokuda, Jill N. [D-HI-2]",
+      "sponsor_party": "D",
+      "sponsor_state": "HI",
+      "cosponsors": [
+        {
+          "name": "Rep. Harshbarger, Diana [R-TN-1]",
+          "party": "R",
+          "state": "TN"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11198?format=json"
+    },
+    {
+      "id": "S.5830",
+      "title": "MEGA Act",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "status": "active",
+      "sponsor": "Sen. Ricketts, Pete [R-NE]",
+      "sponsor_party": "R",
+      "sponsor_state": "NE",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5830?format=json"
+    },
+    {
+      "id": "S.5823",
+      "title": "James T. Woods Community Safety Act",
+      "date": "2026-12-01",
+      "latest_action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 744.",
+      "status": "active",
+      "sponsor": "Sen. Grassley, Chuck [R-IA]",
+      "sponsor_party": "R",
+      "sponsor_state": "IA",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5823?format=json"
+    },
+    {
+      "id": "S.5825",
+      "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+      "status": "active",
+      "sponsor": "Sen. Cruz, Ted [R-TX]",
+      "sponsor_party": "R",
+      "sponsor_state": "TX",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5825?format=json"
+    },
+    {
+      "id": "HR.11197",
+      "title": "Investment Opportunity Expansion Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "status": "active",
+      "sponsor": "Rep. Stutzman, Marlin A. [R-IN-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "IN",
+      "cosponsors": [
+        {
+          "name": "Rep. Meuser, Daniel [R-PA-9]",
+          "party": "R",
+          "state": "PA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11197?format=json"
+    },
+    {
+      "id": "HR.11189",
+      "title": "Making Chronic Care Medications Affordable Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "status": "active",
+      "sponsor": "Rep. Auchincloss, Jake [D-MA-4]",
+      "sponsor_party": "D",
+      "sponsor_state": "MA",
+      "cosponsors": [
+        {
+          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Peters, Scott H. [D-CA-50]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+          "party": "R",
+          "state": "IA"
+        },
+        {
+          "name": "Rep. Davis, Donald G. [D-NC-1]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Dean, Madeleine [D-PA-4]",
+          "party": "D",
+          "state": "PA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11189?format=json"
+    },
+    {
+      "id": "S.5828",
+      "title": "OPSEC Act",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Armed Services.",
+      "status": "active",
+      "sponsor": "Sen. Slotkin, Elissa [D-MI]",
+      "sponsor_party": "D",
+      "sponsor_state": "MI",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5828?format=json"
+    },
+    {
+      "id": "S.5819",
+      "title": "JUDGES Act of 2026",
+      "date": "2026-11-20",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+      "status": "active",
+      "sponsor": "Sen. Young, Todd [R-IN]",
+      "sponsor_party": "R",
+      "sponsor_state": "IN",
+      "cosponsors": [
+        {
+          "name": "Sen. Coons, Christopher A. [D-DE]",
+          "party": "D",
+          "state": "DE"
+        },
+        {
+          "name": "Sen. Lee, Mike [R-UT]",
+          "party": "R",
+          "state": "UT"
+        },
+        {
+          "name": "Sen. Warnock, Raphael G. [D-GA]",
+          "party": "D",
+          "state": "GA"
+        },
+        {
+          "name": "Sen. Cruz, Ted [R-TX]",
+          "party": "R",
+          "state": "TX"
+        },
+        {
+          "name": "Sen. Kim, Andy [D-NJ]",
+          "party": "D",
+          "state": "NJ"
+        },
+        {
+          "name": "Sen. Blackburn, Marsha [R-TN]",
+          "party": "R",
+          "state": "TN"
+        },
+        {
+          "name": "Sen. Hickenlooper, John W. [D-CO]",
+          "party": "D",
+          "state": "CO"
+        },
+        {
+          "name": "Sen. Lankford, James [R-OK]",
+          "party": "R",
+          "state": "OK"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/s/5819?format=json"
+    },
+    {
+      "id": "HR.11186",
+      "title": "Jimmy’s Law",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "status": "active",
+      "sponsor": "Rep. Alford, Mark [R-MO-4]",
+      "sponsor_party": "R",
+      "sponsor_state": "MO",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11186?format=json"
+    },
+    {
+      "id": "HR.11184",
+      "title": "No Red Tape For Addiction Treatment Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "status": "active",
+      "sponsor": "Rep. Tonko, Paul [D-NY-20]",
+      "sponsor_party": "D",
+      "sponsor_state": "NY",
+      "cosponsors": [
+        {
+          "name": "Rep. Miller, Carol D. [R-WV-1]",
+          "party": "R",
+          "state": "WV"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11184?format=json"
+    },
+    {
+      "id": "S.5791",
+      "title": "Gun Theft Prevention Act",
+      "date": "2026-11-19",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+      "status": "active",
+      "sponsor": "Sen. Blunt Rochester, Lisa [D-DE]",
+      "sponsor_party": "D",
+      "sponsor_state": "DE",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5791?format=json"
+    },
+    {
+      "id": "HR.11181",
+      "title": "Mental Health Workforce and Language Access Act of 2026",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the House Committee on Energy and Commerce.",
+      "status": "active",
+      "sponsor": "Rep. Meng, Grace [D-NY-6]",
+      "sponsor_party": "D",
+      "sponsor_state": "NY",
+      "cosponsors": [
+        {
+          "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+          "party": "D",
+          "state": "NY"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11181?format=json"
+    },
+    {
+      "id": "S.5829",
+      "title": "Quantum Defense Readiness Act",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Armed Services.",
+      "status": "active",
+      "sponsor": "Sen. Slotkin, Elissa [D-MI]",
+      "sponsor_party": "D",
+      "sponsor_state": "MI",
+      "cosponsors": [
+        {
+          "name": "Sen. Rounds, Mike [R-SD]",
+          "party": "R",
+          "state": "SD"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/s/5829?format=json"
+    },
+    {
+      "id": "HR.11188",
+      "title": "BIOSIM Act",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "status": "active",
+      "sponsor": "Rep. Auchincloss, Jake [D-MA-4]",
+      "sponsor_party": "D",
+      "sponsor_state": "MA",
+      "cosponsors": [
+        {
+          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Peters, Scott H. [D-CA-50]",
+          "party": "D",
+          "state": "CA"
+        },
+        {
+          "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+          "party": "R",
+          "state": "IA"
+        },
+        {
+          "name": "Rep. Davis, Donald G. [D-NC-1]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Dean, Madeleine [D-PA-4]",
+          "party": "D",
+          "state": "PA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11188?format=json"
     },
     {
       "id": "HR.185",
       "title": "Epstein Files Transparency Act II",
-      "date": "2026-12-01",
-      "latest_action": "Received in the Senate.",
+      "date": "2026-12-02",
+      "latest_action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)",
       "status": "active",
       "sponsor": "Rep. McGovern, James P. [D-MA-2]",
       "sponsor_party": "D",
@@ -50,81 +751,129 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/185?format=json"
     },
     {
-      "id": "S.921",
-      "title": "Tyler’s Law",
-      "date": "2026-11-30",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "id": "HR.11182",
+      "title": "Made in America Act of 2026",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
       "status": "active",
-      "sponsor": "Sen. Banks, Jim [R-IN]",
+      "sponsor": "Rep. Moran, Nathaniel [R-TX-1]",
       "sponsor_party": "R",
-      "sponsor_state": "IN",
+      "sponsor_state": "TX",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hr/11182?format=json"
+    },
+    {
+      "id": "HR.1155",
+      "title": "Recovery of Stolen Checks Act",
+      "date": "2026-12-02",
+      "latest_action": "Message on Senate action sent to the House.",
+      "status": "active",
+      "sponsor": "Rep. Malliotakis, Nicole [R-NY-11]",
+      "sponsor_party": "R",
+      "sponsor_state": "NY",
       "cosponsors": [
         {
-          "name": "Sen. Padilla, Alex [D-CA]",
+          "name": "Rep. Sewell, Terri A. [D-AL-7]",
           "party": "D",
+          "state": "AL"
+        },
+        {
+          "name": "Rep. Kustoff, David [R-TN-8]",
+          "party": "R",
+          "state": "TN"
+        },
+        {
+          "name": "Rep. Issa, Darrell [R-CA-48]",
+          "party": "R",
           "state": "CA"
-        },
-        {
-          "name": "Sen. Grassley, Chuck [R-IA]",
-          "party": "R",
-          "state": "IA"
-        },
-        {
-          "name": "Sen. Warner, Mark R. [D-VA]",
-          "party": "D",
-          "state": "VA"
-        },
-        {
-          "name": "Sen. Young, Todd [R-IN]",
-          "party": "R",
-          "state": "IN"
-        },
-        {
-          "name": "Sen. Scott, Rick [R-FL]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Sen. Mullin, Markwayne [R-OK]",
-          "party": "R",
-          "state": "OK"
-        },
-        {
-          "name": "Sen. Kim, Andy [D-NJ]",
-          "party": "D",
-          "state": "NJ"
-        },
-        {
-          "name": "Sen. Klobuchar, Amy [D-MN]",
-          "party": "D",
-          "state": "MN"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/s/921?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/1155?format=json"
     },
     {
-      "id": "HRES.1678",
-      "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-      "date": "2026-12-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "id": "HR.226",
+      "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
+      "date": "2026-12-02",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.",
       "status": "active",
-      "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+      "sponsor": "Rep. Fleischmann, Charles J. \"Chuck\" [R-TN-3]",
       "sponsor_party": "R",
-      "sponsor_state": "NY",
+      "sponsor_state": "TN",
       "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1678?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/226?format=json"
     },
     {
-      "id": "HRES.1680",
-      "title": "Electing a Member to certain standing committees of the House of Representatives.",
-      "date": "2026-12-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "id": "HR.9503",
+      "title": "Officer Leslie Coffelt U.S. Secret Service Police Act",
+      "date": "2026-12-02",
+      "latest_action": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
       "status": "active",
-      "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+      "sponsor": "Rep. Rutherford, John H. [R-FL-5]",
       "sponsor_party": "R",
-      "sponsor_state": "NY",
+      "sponsor_state": "FL",
+      "cosponsors": [
+        {
+          "name": "Rep. Case, Ed [D-HI-1]",
+          "party": "D",
+          "state": "HI"
+        },
+        {
+          "name": "Rep. Guest, Michael [R-MS-3]",
+          "party": "R",
+          "state": "MS"
+        },
+        {
+          "name": "Rep. Moskowitz, Jared [D-FL-23]",
+          "party": "D",
+          "state": "FL"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/9503?format=json"
+    },
+    {
+      "id": "HR.2317",
+      "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+      "date": "2026-12-02",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.",
+      "status": "active",
+      "sponsor": "Rep. Amodei, Mark E. [R-NV-2]",
+      "sponsor_party": "R",
+      "sponsor_state": "NV",
       "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1680?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/2317?format=json"
+    },
+    {
+      "id": "HR.6652",
+      "title": "U.S. Vets of the FAS Act",
+      "date": "2026-05-14",
+      "latest_action": "Ordered to be Reported by Voice Vote.",
+      "status": "active",
+      "sponsor": "Del. King-Hinds, Kimberlyn [R-MP-At Large]",
+      "sponsor_party": "R",
+      "sponsor_state": "MP",
+      "cosponsors": [
+        {
+          "name": "Del. Radewagen, Aumua Amata Coleman [R-AS-At Large]",
+          "party": "R",
+          "state": "AS"
+        },
+        {
+          "name": "Del. Moylan, James C. [R-GU-At Large]",
+          "party": "R",
+          "state": "GU"
+        },
+        {
+          "name": "Rep. Case, Ed [D-HI-1]",
+          "party": "D",
+          "state": "HI"
+        },
+        {
+          "name": "Rep. Tokuda, Jill N. [D-HI-2]",
+          "party": "D",
+          "state": "HI"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/6652?format=json"
     },
     {
       "id": "HR.3100",
@@ -213,1222 +962,274 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/2332?format=json"
     },
     {
-      "id": "HR.8409",
-      "title": "Post-Disaster Protection Act",
-      "date": "2026-09-15",
-      "latest_action": "Ordered to be Reported by Voice Vote.",
+      "id": "SRES.973",
+      "title": "A resolution designating November 2026 as \"National Hospice and Palliative Care Month\".",
+      "date": "2026-12-02",
+      "latest_action": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929-5930)",
       "status": "active",
-      "sponsor": "Rep. Frost, Maxwell [D-FL-10]",
+      "sponsor": "Sen. Rosen, Jacky [D-NV]",
       "sponsor_party": "D",
-      "sponsor_state": "FL",
+      "sponsor_state": "NV",
       "cosponsors": [
         {
-          "name": "Rep. Ezell, Mike [R-MS-4]",
+          "name": "Sen. Barrasso, John [R-WY]",
           "party": "R",
-          "state": "MS"
+          "state": "WY"
         },
         {
-          "name": "Del. King-Hinds, Kimberlyn [R-MP-At Large]",
-          "party": "R",
-          "state": "MP"
-        },
-        {
-          "name": "Rep. Moskowitz, Jared [D-FL-23]",
-          "party": "D",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Donalds, Byron [R-FL-19]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Mills, Cory [R-FL-7]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Wasserman Schultz, Debbie [D-FL-25]",
-          "party": "D",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Luna, Anna Paulina [R-FL-13]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Webster, Daniel [R-FL-11]",
-          "party": "R",
-          "state": "FL"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/8409?format=json"
-    },
-    {
-      "id": "HR.11056",
-      "title": "POWER Act",
-      "date": "2026-11-18",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
-      "status": "active",
-      "sponsor": "Rep. Chu, Judy [D-CA-28]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Scott, Robert C. \"Bobby\" [D-VA-3]",
-          "party": "D",
-          "state": "VA"
-        },
-        {
-          "name": "Rep. Balint, Becca [D-VT-At Large]",
-          "party": "D",
-          "state": "VT"
-        },
-        {
-          "name": "Rep. Crockett, Jasmine [D-TX-30]",
-          "party": "D",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Davis, Danny K. [D-IL-7]",
-          "party": "D",
-          "state": "IL"
-        },
-        {
-          "name": "Rep. Dean, Madeleine [D-PA-4]",
-          "party": "D",
-          "state": "PA"
-        },
-        {
-          "name": "Rep. Garcia, Sylvia R. [D-TX-29]",
-          "party": "D",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Garcia, Robert [D-CA-42]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
-          "party": "D",
-          "state": "AZ"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/11056?format=json"
-    },
-    {
-      "id": "HR.10999",
-      "title": "Keeping Rural America Safe Act",
-      "date": "2026-11-11",
-      "latest_action": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "active",
-      "sponsor": "Rep. Bacon, Don [R-NE-2]",
-      "sponsor_party": "R",
-      "sponsor_state": "NE",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10999?format=json"
-    },
-    {
-      "id": "S.5526",
-      "title": "Agricultural Act of 2026",
-      "date": "2026-09-24",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 683.",
-      "status": "active",
-      "sponsor": "Sen. Boozman, John [R-AR]",
-      "sponsor_party": "R",
-      "sponsor_state": "AR",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/s/5526?format=json"
-    },
-    {
-      "id": "HR.7567",
-      "title": "Farm, Food, and National Security Act of 2026",
-      "date": "2026-05-19",
-      "latest_action": "Received in the Senate.",
-      "status": "active",
-      "sponsor": "Rep. Thompson, Glenn [R-PA-15]",
-      "sponsor_party": "R",
-      "sponsor_state": "PA",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/7567?format=json"
-    },
-    {
-      "id": "HR.10746",
-      "title": "Fossil Free Finance Act of 2026",
-      "date": "2026-10-05",
-      "latest_action": "Referred to the House Committee on Financial Services.",
-      "status": "active",
-      "sponsor": "Rep. Pressley, Ayanna [D-MA-7]",
-      "sponsor_party": "D",
-      "sponsor_state": "MA",
-      "cosponsors": [
-        {
-          "name": "Rep. Tlaib, Rashida [D-MI-12]",
-          "party": "D",
-          "state": "MI"
-        },
-        {
-          "name": "Rep. Ramirez, Delia C. [D-IL-3]",
-          "party": "D",
-          "state": "IL"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10746?format=json"
-    },
-    {
-      "id": "S.5706",
-      "title": "Fossil Free Finance Act of 2026",
-      "date": "2026-11-10",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "status": "active",
-      "sponsor": "Sen. Markey, Edward J. [D-MA]",
-      "sponsor_party": "D",
-      "sponsor_state": "MA",
-      "cosponsors": [
-        {
-          "name": "Sen. Merkley, Jeff [D-OR]",
-          "party": "D",
-          "state": "OR"
-        },
-        {
-          "name": "Sen. Sanders, Bernard [I-VT]",
-          "party": "I",
-          "state": "VT"
-        },
-        {
-          "name": "Sen. Warren, Elizabeth [D-MA]",
-          "party": "D",
-          "state": "MA"
-        },
-        {
-          "name": "Sen. Welch, Peter [D-VT]",
-          "party": "D",
-          "state": "VT"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/5706?format=json"
-    },
-    {
-      "id": "HR.10993",
-      "title": "Solid Waste Management Improvement Act",
-      "date": "2026-11-11",
-      "latest_action": "Referred to the House Committee on Agriculture.",
-      "status": "active",
-      "sponsor": "Rep. Bacon, Don [R-NE-2]",
-      "sponsor_party": "R",
-      "sponsor_state": "NE",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10993?format=json"
-    },
-    {
-      "id": "S.5708",
-      "title": "Master Sergeant Roy P. Benavidez VA Clinic Act of 2026",
-      "date": "2026-11-10",
-      "latest_action": "Read twice and referred to the Committee on Veterans' Affairs.",
-      "status": "active",
-      "sponsor": "Sen. Cruz, Ted [R-TX]",
-      "sponsor_party": "R",
-      "sponsor_state": "TX",
-      "cosponsors": [
-        {
-          "name": "Sen. Cornyn, John [R-TX]",
-          "party": "R",
-          "state": "TX"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/5708?format=json"
-    },
-    {
-      "id": "HR.10973",
-      "title": "Master Sergeant Roy P. Benavidez VA Clinic Act of 2026",
-      "date": "2026-11-10",
-      "latest_action": "Referred to the House Committee on Veterans' Affairs.",
-      "status": "active",
-      "sponsor": "Rep. Cloud, Michael [R-TX-27]",
-      "sponsor_party": "R",
-      "sponsor_state": "TX",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10973?format=json"
-    },
-    {
-      "id": "HRES.1679",
-      "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
-      "date": "2026-12-01",
-      "latest_action": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Res. 1679, the Chair put the question on ordering the previous question and by voice vote, announced that the ayes had prevailed. Ms. Scanlon demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
-      "status": "active",
-      "sponsor": "Rep. Houchin, Erin [R-IN-9]",
-      "sponsor_party": "R",
-      "sponsor_state": "IN",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1679?format=json"
-    },
-    {
-      "id": "HR.5267",
-      "title": "American Franchise Act",
-      "date": "2026-12-01",
-      "latest_action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
-      "status": "active",
-      "sponsor": "Rep. Hern, Kevin [R-OK-1]",
-      "sponsor_party": "R",
-      "sponsor_state": "OK",
-      "cosponsors": [
-        {
-          "name": "Rep. Davis, Donald G. [D-NC-1]",
-          "party": "D",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Van Duyne, Beth [R-TX-24]",
-          "party": "R",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Scholten, Hillary J. [D-MI-3]",
-          "party": "D",
-          "state": "MI"
-        },
-        {
-          "name": "Rep. Edwards, Chuck [R-NC-11]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Costa, Jim [D-CA-21]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Alford, Mark [R-MO-4]",
-          "party": "R",
-          "state": "MO"
-        },
-        {
-          "name": "Rep. Gray, Adam [D-CA-13]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Pfluger, August [R-TX-11]",
-          "party": "R",
-          "state": "TX"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/5267?format=json"
-    },
-    {
-      "id": "HR.5106",
-      "title": "Restore Trust in Congress Act",
-      "date": "2025-09-03",
-      "latest_action": "Referred to the House Committee on House Administration.",
-      "status": "active",
-      "sponsor": "Rep. Roy, Chip [R-TX-21]",
-      "sponsor_party": "R",
-      "sponsor_state": "TX",
-      "cosponsors": [
-        {
-          "name": "Rep. Magaziner, Seth [D-RI-2]",
-          "party": "D",
-          "state": "RI"
-        },
-        {
-          "name": "Rep. Burchett, Tim [R-TN-2]",
-          "party": "R",
-          "state": "TN"
-        },
-        {
-          "name": "Rep. Jayapal, Pramila [D-WA-7]",
-          "party": "D",
-          "state": "WA"
-        },
-        {
-          "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
-          "party": "R",
-          "state": "PA"
-        },
-        {
-          "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Luna, Anna Paulina [R-FL-13]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Krishnamoorthi, Raja [D-IL-8]",
-          "party": "D",
-          "state": "IL"
-        },
-        {
-          "name": "Rep. Perry, Scott [R-PA-10]",
-          "party": "R",
-          "state": "PA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/5106?format=json"
-    },
-    {
-      "id": "HR.11142",
-      "title": "Stop Insider Trading Act",
-      "date": "2026-12-01",
-      "latest_action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
-      "status": "active",
-      "sponsor": "Rep. Steil, Bryan [R-WI-1]",
-      "sponsor_party": "R",
-      "sponsor_state": "WI",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/11142?format=json"
-    },
-    {
-      "id": "HR.6731",
-      "title": "Restore Trust in Government Act",
-      "date": "2025-12-16",
-      "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "active",
-      "sponsor": "Rep. Magaziner, Seth [D-RI-2]",
-      "sponsor_party": "D",
-      "sponsor_state": "RI",
-      "cosponsors": [
-        {
-          "name": "Rep. Jayapal, Pramila [D-WA-7]",
-          "party": "D",
-          "state": "WA"
-        },
-        {
-          "name": "Rep. Morelle, Joseph D. [D-NY-25]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Jeffries, Hakeem S. [D-NY-8]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Clark, Katherine M. [D-MA-5]",
-          "party": "D",
-          "state": "MA"
-        },
-        {
-          "name": "Rep. Aguilar, Pete [D-CA-33]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Ansari, Yassamin [D-AZ-3]",
-          "party": "D",
-          "state": "AZ"
-        },
-        {
-          "name": "Rep. Randall, Emily [D-WA-6]",
-          "party": "D",
-          "state": "WA"
-        },
-        {
-          "name": "Rep. Johnson, Julie [D-TX-32]",
-          "party": "D",
-          "state": "TX"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/6731?format=json"
-    },
-    {
-      "id": "HRES.1665",
-      "title": "Providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes, and providing for consideration of the bill (H.R. 5267) to preserve the franchise business model.",
-      "date": "2026-11-17",
-      "latest_action": "Placed on the House Calendar, Calendar No. 93.",
-      "status": "active",
-      "sponsor": "Rep. Houchin, Erin [R-IN-9]",
-      "sponsor_party": "R",
-      "sponsor_state": "IN",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1665?format=json"
-    },
-    {
-      "id": "HR.3495",
-      "title": "Direct Seller and Real Estate Agent Harmonization Act",
-      "date": "2026-12-01",
-      "latest_action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
-      "status": "active",
-      "sponsor": "Rep. Kiley, Kevin [R-CA-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Cuellar, Henry [D-TX-28]",
-          "party": "D",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Carbajal, Salud O. [D-CA-24]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
-          "party": "R",
-          "state": "NJ"
-        },
-        {
-          "name": "Rep. Fong, Vince [R-CA-20]",
-          "party": "R",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Suozzi, Thomas R. [D-NY-3]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Moore, Blake D. [R-UT-1]",
-          "party": "R",
-          "state": "UT"
-        },
-        {
-          "name": "Rep. Bergman, Jack [R-MI-1]",
-          "party": "R",
-          "state": "MI"
-        },
-        {
-          "name": "Rep. Moran, Nathaniel [R-TX-1]",
-          "party": "R",
-          "state": "TX"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/3495?format=json"
-    },
-    {
-      "id": "HR.2347",
-      "title": "Bipartisan American Affordability and Jobs Act of 2026",
-      "date": "2026-12-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "active",
-      "sponsor": "Rep. Smucker, Lloyd [R-PA-11]",
-      "sponsor_party": "R",
-      "sponsor_state": "PA",
-      "cosponsors": [
-        {
-          "name": "Rep. Moore, Gwen [D-WI-4]",
+          "name": "Sen. Baldwin, Tammy [D-WI]",
           "party": "D",
           "state": "WI"
         },
         {
-          "name": "Rep. Meeks, Gregory W. [D-NY-5]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Tenney, Claudia [R-NY-24]",
-          "party": "R",
-          "state": "NY"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/2347?format=json"
-    },
-    {
-      "id": "HR.3717",
-      "title": "Golden Mussel Eradication and Control Act of 2025",
-      "date": "2026-09-16",
-      "latest_action": "Subcommittee Hearings Held",
-      "status": "active",
-      "sponsor": "Rep. Harder, Josh [D-CA-9]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Garamendi, John [D-CA-8]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Matsui, Doris O. [D-CA-7]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Thompson, Mike [D-CA-4]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. DeSaulnier, Mark [D-CA-10]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Gray, Adam [D-CA-13]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Costa, Jim [D-CA-21]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Bera, Ami [D-CA-6]",
-          "party": "D",
-          "state": "CA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/3717?format=json"
-    },
-    {
-      "id": "SRES.59",
-      "title": "An original resolution authorizing expenditures by the Committee on Environment and Public Works.",
-      "date": "2025-02-05",
-      "latest_action": "Referred to the Committee on Rules and Administration. (text: CR S672)",
-      "status": "active",
-      "sponsor": "Sen. Capito, Shelley Moore [R-WV]",
-      "sponsor_party": "R",
-      "sponsor_state": "WV",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/sres/59?format=json"
-    },
-    {
-      "id": "S.5715",
-      "title": "End Veteran Homelessness Act of 2026",
-      "date": "2026-11-10",
-      "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S5415)",
-      "status": "active",
-      "sponsor": "Sen. Padilla, Alex [D-CA]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Sen. Blumenthal, Richard [D-CT]",
-          "party": "D",
-          "state": "CT"
-        },
-        {
-          "name": "Sen. Warren, Elizabeth [D-MA]",
-          "party": "D",
-          "state": "MA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/5715?format=json"
-    },
-    {
-      "id": "S.5703",
-      "title": "VA Home Loan Navigator Act",
-      "date": "2026-11-10",
-      "latest_action": "Read twice and referred to the Committee on Veterans' Affairs.",
-      "status": "active",
-      "sponsor": "Sen. Alsobrooks, Angela D. [D-MD]",
-      "sponsor_party": "D",
-      "sponsor_state": "MD",
-      "cosponsors": [
-        {
-          "name": "Sen. Tillis, Thomas [R-NC]",
-          "party": "R",
-          "state": "NC"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/5703?format=json"
-    },
-    {
-      "id": "HR.10784",
-      "title": "Own Not Rent Act",
-      "date": "2026-10-09",
-      "latest_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "active",
-      "sponsor": "Rep. McCormick, Richard [R-GA-7]",
-      "sponsor_party": "R",
-      "sponsor_state": "GA",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10784?format=json"
-    },
-    {
-      "id": "S.471",
-      "title": "No Deductions for Marijuana Businesses Act",
-      "date": "2025-02-06",
-      "latest_action": "Read twice and referred to the Committee on Finance.",
-      "status": "active",
-      "sponsor": "Sen. Lankford, James [R-OK]",
-      "sponsor_party": "R",
-      "sponsor_state": "OK",
-      "cosponsors": [
-        {
-          "name": "Sen. Ricketts, Pete [R-NE]",
+          "name": "Sen. Fischer, Deb [R-NE]",
           "party": "R",
           "state": "NE"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/sres/973?format=json"
+    },
+    {
+      "id": "SRES.978",
+      "title": "A resolution commemorating and supporting the goals of World AIDS Day.",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the Committee on Foreign Relations. (text: CR S5892-5893)",
+      "status": "active",
+      "sponsor": "Sen. Booker, Cory A. [D-NJ]",
+      "sponsor_party": "D",
+      "sponsor_state": "NJ",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/sres/978?format=json"
+    },
+    {
+      "id": "HR.2916",
+      "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+      "date": "2026-12-02",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 748.",
+      "status": "active",
+      "sponsor": "Rep. Stefanik, Elise M. [R-NY-21]",
+      "sponsor_party": "R",
+      "sponsor_state": "NY",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hr/2916?format=json"
+    },
+    {
+      "id": "SRES.976",
+      "title": "A resolution supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2026.",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5891)",
+      "status": "active",
+      "sponsor": "Sen. Moran, Jerry [R-KS]",
+      "sponsor_party": "R",
+      "sponsor_state": "KS",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/sres/976?format=json"
+    },
+    {
+      "id": "SRES.980",
+      "title": "A resolution recognizing the 60th anniversary of the University of Missouri Research Reactor and its contributions to medicine, scientific research, education, national security, and the State of Missouri.",
+      "date": "2026-12-02",
+      "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
+      "status": "active",
+      "sponsor": "Sen. Schmitt, Eric [R-MO]",
+      "sponsor_party": "R",
+      "sponsor_state": "MO",
+      "cosponsors": [
+        {
+          "name": "Sen. Heinrich, Martin [D-NM]",
+          "party": "D",
+          "state": "NM"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/sres/980?format=json"
+    },
+    {
+      "id": "HR.1669",
+      "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+      "date": "2026-12-01",
+      "latest_action": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "status": "active",
+      "sponsor": "Rep. Cohen, Steve [D-TN-9]",
+      "sponsor_party": "D",
+      "sponsor_state": "TN",
+      "cosponsors": [
+        {
+          "name": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+          "party": "R",
+          "state": "GA"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/1669?format=json"
+    },
+    {
+      "id": "SRES.975",
+      "title": "A resolution recognizing and supporting individuals born with congenital disabilities or malformations due to thalidomide exposure.",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5891)",
+      "status": "active",
+      "sponsor": "Sen. Kennedy, John [R-LA]",
+      "sponsor_party": "R",
+      "sponsor_state": "LA",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/sres/975?format=json"
+    },
+    {
+      "id": "SRES.977",
+      "title": "A resolution recognizing the 85th anniversary of the Civil Air Patrol.",
+      "date": "2026-12-01",
+      "latest_action": "Referred to the Committee on the Judiciary. (text: CR S5892)",
+      "status": "active",
+      "sponsor": "Sen. Britt, Katie Boyd [R-AL]",
+      "sponsor_party": "R",
+      "sponsor_state": "AL",
+      "cosponsors": [
+        {
+          "name": "Sen. Tuberville, Tommy [R-AL]",
+          "party": "R",
+          "state": "AL"
+        },
+        {
+          "name": "Sen. Crapo, Mike [R-ID]",
+          "party": "R",
+          "state": "ID"
+        },
+        {
+          "name": "Sen. King, Angus S., Jr. [I-ME]",
+          "party": "I",
+          "state": "ME"
+        },
+        {
+          "name": "Sen. Cortez Masto, Catherine [D-NV]",
+          "party": "D",
+          "state": "NV"
+        },
+        {
+          "name": "Sen. Boozman, John [R-AR]",
+          "party": "R",
+          "state": "AR"
         },
         {
           "name": "Sen. Budd, Ted [R-NC]",
           "party": "R",
           "state": "NC"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/471?format=json"
-    },
-    {
-      "id": "HRES.1666",
-      "title": "Declaring support and gratitude by the House of Representatives to food banks, food pantries, and other community-based organizations working to end food insecurity and providing other essential services in the United States.",
-      "date": "2026-11-17",
-      "latest_action": "Referred to the House Committee on Agriculture.",
-      "status": "active",
-      "sponsor": "Rep. Correa, J. Luis [D-CA-46]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
-          "party": "D",
-          "state": "NJ"
         },
         {
-          "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
-          "party": "D",
-          "state": "IL"
+          "name": "Sen. Cotton, Tom [R-AR]",
+          "party": "R",
+          "state": "AR"
         },
         {
-          "name": "Rep. Pettersen, Brittany [D-CO-7]",
-          "party": "D",
-          "state": "CO"
-        },
-        {
-          "name": "Rep. García, Jesús G. \"Chuy\" [D-IL-4]",
-          "party": "D",
-          "state": "IL"
-        },
-        {
-          "name": "Rep. Min, Dave [D-CA-47]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Ross, Deborah K. [D-NC-2]",
-          "party": "D",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Titus, Dina [D-NV-1]",
-          "party": "D",
-          "state": "NV"
-        },
-        {
-          "name": "Rep. Case, Ed [D-HI-1]",
+          "name": "Sen. Schatz, Brian [D-HI]",
           "party": "D",
           "state": "HI"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1666?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/sres/977?format=json"
     },
     {
-      "id": "SRES.60",
-      "title": "An original resolution authorizing expenditures by the Committee on Indian Affairs.",
-      "date": "2025-02-05",
-      "latest_action": "Referred to the Committee on Rules and Administration. (text: CR S672-673)",
+      "id": "S.5827",
+      "title": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "status": "active",
-      "sponsor": "Sen. Murkowski, Lisa [R-AK]",
-      "sponsor_party": "R",
-      "sponsor_state": "AK",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/sres/60?format=json"
-    },
-    {
-      "id": "S.5694",
-      "title": "Barona Group of Capitan Grande Band of Mission Indians Land Transfer Act of 2026",
-      "date": "2026-11-09",
-      "latest_action": "Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory remarks on measure: CR S5358)",
-      "status": "active",
-      "sponsor": "Sen. Padilla, Alex [D-CA]",
+      "sponsor": "Sen. Slotkin, Elissa [D-MI]",
       "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Sen. Schiff, Adam B. [D-CA]",
-          "party": "D",
-          "state": "CA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/5694?format=json"
+      "sponsor_state": "MI",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/s/5827?format=json"
     },
     {
-      "id": "HR.8483",
-      "title": "Barona Group of Capitan Grande Band of Mission Indians Land Transfer Act of 2026",
-      "date": "2026-11-18",
-      "latest_action": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
+      "id": "HR.5682",
+      "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+      "date": "2026-12-02",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 750.",
       "status": "active",
       "sponsor": "Rep. Issa, Darrell [R-CA-48]",
       "sponsor_party": "R",
       "sponsor_state": "CA",
       "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hr/8483?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/5682?format=json"
     },
     {
-      "id": "HR.3613",
-      "title": "Streamlining Foreign Military Sales Act of 2025",
-      "date": "2025-07-22",
-      "latest_action": "Ordered to be Reported by the Yeas and Nays: 27 - 23.",
+      "id": "S.5822",
+      "title": "A bill to amend the Foreign Intelligence Surveillance Act of 1978 to improve transparency, and for other purposes.",
+      "date": "2026-11-30",
+      "latest_action": "Read twice and referred to the Committee on the Judiciary.",
       "status": "active",
-      "sponsor": "Rep. Zinke, Ryan K. [R-MT-1]",
-      "sponsor_party": "R",
-      "sponsor_state": "MT",
+      "sponsor": "Sen. Wyden, Ron [D-OR]",
+      "sponsor_party": "D",
+      "sponsor_state": "OR",
       "cosponsors": [
         {
-          "name": "Rep. Panetta, Jimmy [D-CA-19]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Aderholt, Robert B. [R-AL-4]",
+          "name": "Sen. Lummis, Cynthia M. [R-WY]",
           "party": "R",
-          "state": "AL"
-        },
-        {
-          "name": "Rep. Lawler, Michael [R-NY-17]",
-          "party": "R",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Baumgartner, Michael [R-WA-5]",
-          "party": "R",
-          "state": "WA"
-        },
-        {
-          "name": "Rep. Cuellar, Henry [D-TX-28]",
-          "party": "D",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Kim, Young [R-CA-40]",
-          "party": "R",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Messmer, Mark B. [R-IN-8]",
-          "party": "R",
-          "state": "IN"
+          "state": "WY"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/3613?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/s/5822?format=json"
     },
     {
-      "id": "S.2838",
-      "title": "Protecting Our Democracy Act",
-      "date": "2025-09-17",
-      "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "id": "SRES.981",
+      "title": "A resolution expressing support for the designation of September 2026 as \"National Prostate Cancer Awareness Month\".",
+      "date": "2026-12-02",
+      "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927-5928)",
       "status": "active",
-      "sponsor": "Sen. Schiff, Adam B. [D-CA]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
+      "sponsor": "Sen. Crapo, Mike [R-ID]",
+      "sponsor_party": "R",
+      "sponsor_state": "ID",
       "cosponsors": [
         {
-          "name": "Sen. Klobuchar, Amy [D-MN]",
-          "party": "D",
-          "state": "MN"
-        },
-        {
-          "name": "Sen. Kim, Andy [D-NJ]",
+          "name": "Sen. Booker, Cory A. [D-NJ]",
           "party": "D",
           "state": "NJ"
         },
         {
-          "name": "Sen. Blumenthal, Richard [D-CT]",
-          "party": "D",
-          "state": "CT"
+          "name": "Sen. Risch, James E. [R-ID]",
+          "party": "R",
+          "state": "ID"
         },
         {
-          "name": "Sen. Padilla, Alex [D-CA]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Sen. Gallego, Ruben [D-AZ]",
-          "party": "D",
-          "state": "AZ"
-        },
-        {
-          "name": "Sen. Alsobrooks, Angela D. [D-MD]",
+          "name": "Sen. Van Hollen, Chris [D-MD]",
           "party": "D",
           "state": "MD"
-        },
-        {
-          "name": "Sen. Sanders, Bernard [I-VT]",
-          "party": "I",
-          "state": "VT"
-        },
-        {
-          "name": "Sen. Hirono, Mazie K. [D-HI]",
-          "party": "D",
-          "state": "HI"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/s/2838?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/sres/981?format=json"
     },
     {
-      "id": "HR.8831",
-      "title": "Protecting Our Democracy Act",
-      "date": "2026-05-14",
-      "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, House Administration, the Budget, Transportation and Infrastructure, Rules, Foreign Affairs, Ways and Means, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "id": "HR.11196",
+      "title": "To amend the Internal Revenue Code of 1986 to increase protections for churches with respect to inquiries and examinations by the Internal Revenue Service.",
+      "date": "2026-12-02",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
       "status": "active",
-      "sponsor": "Rep. Raskin, Jamie [D-MD-8]",
-      "sponsor_party": "D",
-      "sponsor_state": "MD",
-      "cosponsors": [
-        {
-          "name": "Rep. Garcia, Robert [D-CA-42]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Morelle, Joseph D. [D-NY-25]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. Amo, Gabe [D-RI-1]",
-          "party": "D",
-          "state": "RI"
-        },
-        {
-          "name": "Rep. Ansari, Yassamin [D-AZ-3]",
-          "party": "D",
-          "state": "AZ"
-        },
-        {
-          "name": "Rep. Balint, Becca [D-VT-At Large]",
-          "party": "D",
-          "state": "VT"
-        },
-        {
-          "name": "Rep. Barragán, Nanette Diaz [D-CA-44]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Beatty, Joyce [D-OH-3]",
-          "party": "D",
-          "state": "OH"
-        },
-        {
-          "name": "Rep. Bell, Wesley [D-MO-1]",
-          "party": "D",
-          "state": "MO"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/8831?format=json"
-    },
-    {
-      "id": "HR.3535",
-      "title": "Stop Foreign Funds in Elections Act",
-      "date": "2026-07-14",
-      "latest_action": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration.",
-      "status": "active",
-      "sponsor": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+      "sponsor": "Rep. Schmidt, Derek [R-KS-2]",
       "sponsor_party": "R",
-      "sponsor_state": "PA",
-      "cosponsors": [
-        {
-          "name": "Rep. Golden, Jared F. [D-ME-2]",
-          "party": "D",
-          "state": "ME"
-        },
-        {
-          "name": "Rep. Lee, Susie [D-NV-3]",
-          "party": "D",
-          "state": "NV"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/3535?format=json"
-    },
-    {
-      "id": "HR.9503",
-      "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
-      "date": "2026-12-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "active",
-      "sponsor": "Rep. Rutherford, John H. [R-FL-5]",
-      "sponsor_party": "R",
-      "sponsor_state": "FL",
-      "cosponsors": [
-        {
-          "name": "Rep. Case, Ed [D-HI-1]",
-          "party": "D",
-          "state": "HI"
-        },
-        {
-          "name": "Rep. Guest, Michael [R-MS-3]",
-          "party": "R",
-          "state": "MS"
-        },
-        {
-          "name": "Rep. Moskowitz, Jared [D-FL-23]",
-          "party": "D",
-          "state": "FL"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/9503?format=json"
-    },
-    {
-      "id": "HR.10167",
-      "title": "Common Cents Act",
-      "date": "2026-11-20",
-      "latest_action": "Became Public Law No: 119-143.",
-      "status": "active",
-      "sponsor": "Rep. McClain, Lisa C. [R-MI-9]",
-      "sponsor_party": "R",
-      "sponsor_state": "MI",
-      "cosponsors": [
-        {
-          "name": "Rep. Garcia, Robert [D-CA-42]",
-          "party": "D",
-          "state": "CA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/10167?format=json"
-    },
-    {
-      "id": "HR.1715",
-      "title": "Public Health Funding Restoration Act",
-      "date": "2025-02-27",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "active",
-      "sponsor": "Rep. Matsui, Doris O. [D-CA-7]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Barragán, Nanette Diaz [D-CA-44]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Rep. Cherfilus-McCormick, Sheila [D-FL-20]",
-          "party": "D",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Castor, Kathy [D-FL-14]",
-          "party": "D",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Tonko, Paul [D-NY-20]",
-          "party": "D",
-          "state": "NY"
-        },
-        {
-          "name": "Rep. McClellan, Jennifer L. [D-VA-4]",
-          "party": "D",
-          "state": "VA"
-        },
-        {
-          "name": "Rep. Tlaib, Rashida [D-MI-12]",
-          "party": "D",
-          "state": "MI"
-        },
-        {
-          "name": "Rep. Cohen, Steve [D-TN-9]",
-          "party": "D",
-          "state": "TN"
-        },
-        {
-          "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
-          "party": "D",
-          "state": "DC"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/1715?format=json"
-    },
-    {
-      "id": "HR.6155",
-      "title": "Federal Carjacking Enforcement Act",
-      "date": "2025-11-19",
-      "latest_action": "Referred to the House Committee on the Judiciary.",
-      "status": "active",
-      "sponsor": "Rep. Moore, Barry [R-AL-1]",
-      "sponsor_party": "R",
-      "sponsor_state": "AL",
-      "cosponsors": [
-        {
-          "name": "Rep. Cuellar, Henry [D-TX-28]",
-          "party": "D",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Kustoff, David [R-TN-8]",
-          "party": "R",
-          "state": "TN"
-        },
-        {
-          "name": "Rep. Guest, Michael [R-MS-3]",
-          "party": "R",
-          "state": "MS"
-        },
-        {
-          "name": "Rep. Luna, Anna Paulina [R-FL-13]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Gill, Brandon [R-TX-26]",
-          "party": "R",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Harris, Mark [R-NC-8]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Rutherford, John H. [R-FL-5]",
-          "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Williams, Roger [R-TX-25]",
-          "party": "R",
-          "state": "TX"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/6155?format=json"
-    },
-    {
-      "id": "HR.2957",
-      "title": "STRONG Support for Children Act of 2025",
-      "date": "2025-04-17",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "active",
-      "sponsor": "Rep. Pressley, Ayanna [D-MA-7]",
-      "sponsor_party": "D",
-      "sponsor_state": "MA",
-      "cosponsors": [
-        {
-          "name": "Rep. Thanedar, Shri [D-MI-13]",
-          "party": "D",
-          "state": "MI"
-        },
-        {
-          "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
-          "party": "D",
-          "state": "DC"
-        },
-        {
-          "name": "Rep. Tlaib, Rashida [D-MI-12]",
-          "party": "D",
-          "state": "MI"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/2957?format=json"
-    },
-    {
-      "id": "S.4445",
-      "title": "Veterans Protection from Fraud Act of 2026",
-      "date": "2026-11-20",
-      "latest_action": "Held at the desk.",
-      "status": "active",
-      "sponsor": "Sen. Cortez Masto, Catherine [D-NV]",
-      "sponsor_party": "D",
-      "sponsor_state": "NV",
-      "cosponsors": [
-        {
-          "name": "Sen. Budd, Ted [R-NC]",
-          "party": "R",
-          "state": "NC"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/4445?format=json"
-    },
-    {
-      "id": "HR.4882",
-      "title": "Gun Safety Board and Research Act",
-      "date": "2025-08-05",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "active",
-      "sponsor": "Rep. DeSaulnier, Mark [D-CA-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Thompson, Mike [D-CA-4]",
-          "party": "D",
-          "state": "CA"
-        },
-        {
-          "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
-          "party": "D",
-          "state": "DC"
-        },
-        {
-          "name": "Rep. Bell, Wesley [D-MO-1]",
-          "party": "D",
-          "state": "MO"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/4882?format=json"
-    },
-    {
-      "id": "HR.4883",
-      "title": "Local Gun Violence Reduction Act",
-      "date": "2025-08-05",
-      "latest_action": "Referred to the House Committee on Energy and Commerce.",
-      "status": "active",
-      "sponsor": "Rep. DeSaulnier, Mark [D-CA-10]",
-      "sponsor_party": "D",
-      "sponsor_state": "CA",
-      "cosponsors": [
-        {
-          "name": "Rep. Thompson, Mike [D-CA-4]",
-          "party": "D",
-          "state": "CA"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/4883?format=json"
-    },
-    {
-      "id": "SRES.979",
-      "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-      "date": "2026-12-01",
-      "latest_action": "Placed on Senate Executive Calendar under Over, Under the Rule. Calendar No. 7.",
-      "status": "active",
-      "sponsor": "Sen. Thune, John [R-SD]",
-      "sponsor_party": "R",
-      "sponsor_state": "SD",
+      "sponsor_state": "KS",
       "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/sres/979?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/11196?format=json"
     },
     {
-      "id": "S.2807",
-      "title": "RESPECT Act of 2026",
-      "date": "2026-12-01",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 741.",
+      "id": "HR.4463",
+      "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.",
+      "date": "2026-12-02",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 749.",
       "status": "active",
-      "sponsor": "Sen. Cornyn, John [R-TX]",
+      "sponsor": "Rep. Norman, Ralph [R-SC-5]",
       "sponsor_party": "R",
-      "sponsor_state": "TX",
+      "sponsor_state": "SC",
       "cosponsors": [
         {
-          "name": "Sen. Hirono, Mazie K. [D-HI]",
-          "party": "D",
-          "state": "HI"
-        },
-        {
-          "name": "Sen. Murkowski, Lisa [R-AK]",
+          "name": "Rep. Moore, Tim [R-NC-14]",
           "party": "R",
-          "state": "AK"
+          "state": "NC"
         },
         {
-          "name": "Sen. Fetterman, John [D-PA]",
-          "party": "D",
-          "state": "PA"
-        },
-        {
-          "name": "Sen. Scott, Rick [R-FL]",
+          "name": "Rep. McDowell, Addison P. [R-NC-6]",
           "party": "R",
-          "state": "FL"
-        },
-        {
-          "name": "Sen. Schiff, Adam B. [D-CA]",
-          "party": "D",
-          "state": "CA"
+          "state": "NC"
         }
       ],
-      "url": "https://api.congress.gov/v3/bill/119/s/2807?format=json"
+      "url": "https://api.congress.gov/v3/bill/119/hr/4463?format=json"
     }
   ]
 }
