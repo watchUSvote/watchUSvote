@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:00:07.223014+00:00",
+  "updated_at": "2026-12-06T14:31:20.628281+00:00",
   "senators": [
     {
       "name": "Hern, Kevin",
@@ -11864,42 +11864,6 @@
   ],
   "bills": [
     {
-      "id": "HRES.730",
-      "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
-      "date": "2025-09-17",
-      "latest_action": "Referred to the House Committee on Rules.",
-      "status": "active",
-      "sponsor": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
-      "sponsor_party": "R",
-      "sponsor_state": "PA",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/730?format=json"
-    },
-    {
-      "id": "HRES.1505",
-      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
-      "date": "2026-09-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "active",
-      "sponsor": "Rep. Guest, Michael [R-MS-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "MS",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
-    },
-    {
-      "id": "HRES.574",
-      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
-      "date": "2025-07-10",
-      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
-      "status": "active",
-      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
-      "sponsor_party": "R",
-      "sponsor_state": "OH",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
-    },
-    {
       "id": "HR.8597",
       "title": "Air Traffic Situational Awareness Enhancement Act",
       "date": "2026-09-15",
@@ -11926,6 +11890,200 @@
         }
       ],
       "url": "https://api.congress.gov/v3/bill/119/hr/8597?format=json"
+    },
+    {
+      "id": "S.3929",
+      "title": "Air Traffic Situational Awareness Enhancement Act",
+      "date": "2026-12-03",
+      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 752.",
+      "status": "active",
+      "sponsor": "Sen. Sheehy, Tim [R-MT]",
+      "sponsor_party": "R",
+      "sponsor_state": "MT",
+      "cosponsors": [
+        {
+          "name": "Sen. Merkley, Jeff [D-OR]",
+          "party": "D",
+          "state": "OR"
+        },
+        {
+          "name": "Sen. Daines, Steve [R-MT]",
+          "party": "R",
+          "state": "MT"
+        },
+        {
+          "name": "Sen. Wyden, Ron [D-OR]",
+          "party": "D",
+          "state": "OR"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/s/3929?format=json"
+    },
+    {
+      "id": "HRES.1504",
+      "title": "Recommending that the House of Representatives find Michael Joseph in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
+      "date": "2026-09-01",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Guest, Michael [R-MS-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "MS",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/1504?format=json"
+    },
+    {
+      "id": "HRES.851",
+      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
+      "date": "2025-10-31",
+      "latest_action": "Referred to the House Committee on Education and Workforce.",
+      "status": "active",
+      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "IA",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
+    },
+    {
+      "id": "HRES.574",
+      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
+      "date": "2025-07-10",
+      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+      "status": "active",
+      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "OH",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
+    },
+    {
+      "id": "HRES.711",
+      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
+      "date": "2025-09-16",
+      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "status": "active",
+      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
+      "sponsor_party": "R",
+      "sponsor_state": "NC",
+      "cosponsors": [
+        {
+          "name": "Rep. Foxx, Virginia [R-NC-5]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Ross, Deborah K. [D-NC-2]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Adams, Alma S. [D-NC-12]",
+          "party": "D",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Harrigan, Pat [R-NC-10]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. McDowell, Addison P. [R-NC-6]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Moore, Tim [R-NC-14]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Knott, Brad [R-NC-13]",
+          "party": "R",
+          "state": "NC"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
+    },
+    {
+      "id": "HRES.730",
+      "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
+      "date": "2025-09-17",
+      "latest_action": "Referred to the House Committee on Rules.",
+      "status": "active",
+      "sponsor": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+      "sponsor_party": "R",
+      "sponsor_state": "PA",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/730?format=json"
+    },
+    {
+      "id": "HRES.1505",
+      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
+      "date": "2026-09-01",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "active",
+      "sponsor": "Rep. Guest, Michael [R-MS-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "MS",
+      "cosponsors": [],
+      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
+    },
+    {
+      "id": "HR.2032",
+      "title": "BITCOIN Act of 2025",
+      "date": "2025-03-11",
+      "latest_action": "Referred to the House Committee on Financial Services.",
+      "status": "active",
+      "sponsor": "Rep. Begich, Nicholas [R-AK-At Large]",
+      "sponsor_party": "R",
+      "sponsor_state": "AK",
+      "cosponsors": [
+        {
+          "name": "Rep. McDowell, Addison [R-NC-6]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Harrigan, Pat [R-NC-10]",
+          "party": "R",
+          "state": "NC"
+        },
+        {
+          "name": "Rep. Rulli, Michael A. [R-OH-6]",
+          "party": "R",
+          "state": "OH"
+        },
+        {
+          "name": "Rep. Nehls, Troy E. [R-TX-22]",
+          "party": "R",
+          "state": "TX"
+        },
+        {
+          "name": "Rep. Taylor, David [R-OH-2]",
+          "party": "R",
+          "state": "OH"
+        },
+        {
+          "name": "Rep. Collins, Mike [R-GA-10]",
+          "party": "R",
+          "state": "GA"
+        },
+        {
+          "name": "Rep. Onder, Robert [R-MO-3]",
+          "party": "R",
+          "state": "MO"
+        },
+        {
+          "name": "Del. King-Hinds, Kimberlyn [R-MP-At Large]",
+          "party": "R",
+          "state": "MP"
+        }
+      ],
+      "url": "https://api.congress.gov/v3/bill/119/hr/2032?format=json"
     },
     {
       "id": "HR.8957",
@@ -12032,164 +12190,6 @@
         }
       ],
       "url": "https://api.congress.gov/v3/bill/119/hr/3633?format=json"
-    },
-    {
-      "id": "HRES.1504",
-      "title": "Recommending that the House of Representatives find Michael Joseph in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
-      "date": "2026-09-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "active",
-      "sponsor": "Rep. Guest, Michael [R-MS-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "MS",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/1504?format=json"
-    },
-    {
-      "id": "S.3929",
-      "title": "Air Traffic Situational Awareness Enhancement Act",
-      "date": "2026-12-03",
-      "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 752.",
-      "status": "active",
-      "sponsor": "Sen. Sheehy, Tim [R-MT]",
-      "sponsor_party": "R",
-      "sponsor_state": "MT",
-      "cosponsors": [
-        {
-          "name": "Sen. Merkley, Jeff [D-OR]",
-          "party": "D",
-          "state": "OR"
-        },
-        {
-          "name": "Sen. Daines, Steve [R-MT]",
-          "party": "R",
-          "state": "MT"
-        },
-        {
-          "name": "Sen. Wyden, Ron [D-OR]",
-          "party": "D",
-          "state": "OR"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/s/3929?format=json"
-    },
-    {
-      "id": "HRES.851",
-      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
-      "date": "2025-10-31",
-      "latest_action": "Referred to the House Committee on Education and Workforce.",
-      "status": "active",
-      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "IA",
-      "cosponsors": [],
-      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
-    },
-    {
-      "id": "HRES.711",
-      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
-      "date": "2025-09-16",
-      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "status": "active",
-      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
-      "sponsor_party": "R",
-      "sponsor_state": "NC",
-      "cosponsors": [
-        {
-          "name": "Rep. Foxx, Virginia [R-NC-5]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Ross, Deborah K. [D-NC-2]",
-          "party": "D",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Murphy, Gregory F. [R-NC-3]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Adams, Alma S. [D-NC-12]",
-          "party": "D",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Harrigan, Pat [R-NC-10]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. McDowell, Addison P. [R-NC-6]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Moore, Tim [R-NC-14]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Knott, Brad [R-NC-13]",
-          "party": "R",
-          "state": "NC"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
-    },
-    {
-      "id": "HR.2032",
-      "title": "BITCOIN Act of 2025",
-      "date": "2025-03-11",
-      "latest_action": "Referred to the House Committee on Financial Services.",
-      "status": "active",
-      "sponsor": "Rep. Begich, Nicholas [R-AK-At Large]",
-      "sponsor_party": "R",
-      "sponsor_state": "AK",
-      "cosponsors": [
-        {
-          "name": "Rep. McDowell, Addison [R-NC-6]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Harrigan, Pat [R-NC-10]",
-          "party": "R",
-          "state": "NC"
-        },
-        {
-          "name": "Rep. Rulli, Michael A. [R-OH-6]",
-          "party": "R",
-          "state": "OH"
-        },
-        {
-          "name": "Rep. Nehls, Troy E. [R-TX-22]",
-          "party": "R",
-          "state": "TX"
-        },
-        {
-          "name": "Rep. Taylor, David [R-OH-2]",
-          "party": "R",
-          "state": "OH"
-        },
-        {
-          "name": "Rep. Collins, Mike [R-GA-10]",
-          "party": "R",
-          "state": "GA"
-        },
-        {
-          "name": "Rep. Onder, Robert [R-MO-3]",
-          "party": "R",
-          "state": "MO"
-        },
-        {
-          "name": "Del. King-Hinds, Kimberlyn [R-MP-At Large]",
-          "party": "R",
-          "state": "MP"
-        }
-      ],
-      "url": "https://api.congress.gov/v3/bill/119/hr/2032?format=json"
     },
     {
       "id": "HR.1493",
@@ -12603,23 +12603,7 @@
       "sponsor": "Rep. Dingell, Debbie [D-MI-6]",
       "sponsor_party": "D",
       "sponsor_state": "MI",
-      "cosponsors": [
-        {
-          "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
-          "party": "R",
-          "state": "PA"
-        },
-        {
-          "name": "Rep. Wasserman Schultz, Debbie [D-FL-25]",
-          "party": "D",
-          "state": "FL"
-        },
-        {
-          "name": "Rep. Kelly, Mike [R-PA-16]",
-          "party": "R",
-          "state": "PA"
-        }
-      ],
+      "cosponsors": [],
       "url": "https://api.congress.gov/v3/bill/119/hres/1685?format=json"
     },
     {
@@ -13620,78 +13604,6 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/8597?format=json"
     },
     {
-      "id": "HRES.574",
-      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
-      "date": "2025-07-10",
-      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
-      "sponsor_party": "R",
-      "sponsor_state": "OH",
-      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
-    },
-    {
-      "id": "HRES.851",
-      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
-      "date": "2025-10-31",
-      "latest_action": "Referred to the House Committee on Education and Workforce.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "IA",
-      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
-    },
-    {
-      "id": "HR.3633",
-      "title": "Digital Asset Market Clarity Act",
-      "date": "2026-09-15",
-      "latest_action": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Hill, J. French [R-AR-2]",
-      "sponsor_party": "R",
-      "sponsor_state": "AR",
-      "url": "https://api.congress.gov/v3/bill/119/hr/3633?format=json"
-    },
-    {
-      "id": "HR.8957",
-      "title": "American Reserve Modernization Act of 2026",
-      "date": "2026-11-24",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 789.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
-      "sponsor_party": "R",
-      "sponsor_state": "AK",
-      "url": "https://api.congress.gov/v3/bill/119/hr/8957?format=json"
-    },
-    {
-      "id": "HRES.711",
-      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
-      "date": "2025-09-16",
-      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
-      "sponsor_party": "R",
-      "sponsor_state": "NC",
-      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
-    },
-    {
-      "id": "HRES.1505",
-      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
-      "date": "2026-09-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "reported_from_committee",
-      "chamber": "House",
-      "sponsor": "Rep. Guest, Michael [R-MS-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "MS",
-      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
-    },
-    {
       "id": "S.3929",
       "title": "Air Traffic Situational Awareness Enhancement Act",
       "date": "2026-12-03",
@@ -13716,6 +13628,30 @@
       "url": "https://api.congress.gov/v3/bill/119/hres/1504?format=json"
     },
     {
+      "id": "HRES.1505",
+      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
+      "date": "2026-09-01",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Guest, Michael [R-MS-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "MS",
+      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
+    },
+    {
+      "id": "HRES.711",
+      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
+      "date": "2025-09-16",
+      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
+      "sponsor_party": "R",
+      "sponsor_state": "NC",
+      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
+    },
+    {
       "id": "HRES.730",
       "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
       "date": "2025-09-17",
@@ -13726,6 +13662,42 @@
       "sponsor_party": "R",
       "sponsor_state": "PA",
       "url": "https://api.congress.gov/v3/bill/119/hres/730?format=json"
+    },
+    {
+      "id": "HRES.574",
+      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
+      "date": "2025-07-10",
+      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "OH",
+      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
+    },
+    {
+      "id": "HRES.851",
+      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
+      "date": "2025-10-31",
+      "latest_action": "Referred to the House Committee on Education and Workforce.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "IA",
+      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
+    },
+    {
+      "id": "HR.8957",
+      "title": "American Reserve Modernization Act of 2026",
+      "date": "2026-11-24",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 789.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
+      "sponsor_party": "R",
+      "sponsor_state": "AK",
+      "url": "https://api.congress.gov/v3/bill/119/hr/8957?format=json"
     },
     {
       "id": "HR.2032",
@@ -13740,15 +13712,27 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/2032?format=json"
     },
     {
+      "id": "HR.3633",
+      "title": "Digital Asset Market Clarity Act",
+      "date": "2026-09-15",
+      "latest_action": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
+      "status": "reported_from_committee",
+      "chamber": "House",
+      "sponsor": "Rep. Hill, J. French [R-AR-2]",
+      "sponsor_party": "R",
+      "sponsor_state": "AR",
+      "url": "https://api.congress.gov/v3/bill/119/hr/3633?format=json"
+    },
+    {
       "id": "HR.1493",
       "title": "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026",
       "date": "2026-12-03",
       "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
       "status": "reported_from_committee",
       "chamber": "House",
-      "sponsor": "Rep. Pallone, Frank [D-NJ-6]",
-      "sponsor_party": "D",
-      "sponsor_state": "NJ",
+      "sponsor": "Unknown",
+      "sponsor_party": "?",
+      "sponsor_state": "?",
       "url": "https://api.congress.gov/v3/bill/119/hr/1493?format=json"
     },
     {
@@ -13758,9 +13742,9 @@
       "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
       "status": "reported_from_committee",
       "chamber": "House",
-      "sponsor": "Rep. Kelly, Robin L. [D-IL-2]",
-      "sponsor_party": "D",
-      "sponsor_state": "IL",
+      "sponsor": "Unknown",
+      "sponsor_party": "?",
+      "sponsor_state": "?",
       "url": "https://api.congress.gov/v3/bill/119/hr/2001?format=json"
     },
     {
@@ -13980,78 +13964,6 @@
       "url": "https://api.congress.gov/v3/bill/119/hr/8597?format=json"
     },
     {
-      "id": "HRES.574",
-      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
-      "date": "2025-07-10",
-      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
-      "sponsor_party": "R",
-      "sponsor_state": "OH",
-      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
-    },
-    {
-      "id": "HRES.851",
-      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
-      "date": "2025-10-31",
-      "latest_action": "Referred to the House Committee on Education and Workforce.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "IA",
-      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
-    },
-    {
-      "id": "HR.3633",
-      "title": "Digital Asset Market Clarity Act",
-      "date": "2026-09-15",
-      "latest_action": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Hill, J. French [R-AR-2]",
-      "sponsor_party": "R",
-      "sponsor_state": "AR",
-      "url": "https://api.congress.gov/v3/bill/119/hr/3633?format=json"
-    },
-    {
-      "id": "HR.8957",
-      "title": "American Reserve Modernization Act of 2026",
-      "date": "2026-11-24",
-      "latest_action": "Placed on the Union Calendar, Calendar No. 789.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
-      "sponsor_party": "R",
-      "sponsor_state": "AK",
-      "url": "https://api.congress.gov/v3/bill/119/hr/8957?format=json"
-    },
-    {
-      "id": "HRES.711",
-      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
-      "date": "2025-09-16",
-      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
-      "sponsor_party": "R",
-      "sponsor_state": "NC",
-      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
-    },
-    {
-      "id": "HRES.1505",
-      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
-      "date": "2026-09-01",
-      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "reported_from_committee",
-      "chamber": "Senate",
-      "sponsor": "Rep. Guest, Michael [R-MS-3]",
-      "sponsor_party": "R",
-      "sponsor_state": "MS",
-      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
-    },
-    {
       "id": "S.3929",
       "title": "Air Traffic Situational Awareness Enhancement Act",
       "date": "2026-12-03",
@@ -14076,6 +13988,30 @@
       "url": "https://api.congress.gov/v3/bill/119/hres/1504?format=json"
     },
     {
+      "id": "HRES.1505",
+      "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
+      "date": "2026-09-01",
+      "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Guest, Michael [R-MS-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "MS",
+      "url": "https://api.congress.gov/v3/bill/119/hres/1505?format=json"
+    },
+    {
+      "id": "HRES.711",
+      "title": "Honoring the victims of Hurricane Helene and expressing condolences and support for the affected communities in western North Carolina, specifically North Carolina's 11th Congressional District, 1 year after the hurricane made landfall in the State on September 27, 2024.",
+      "date": "2025-09-16",
+      "latest_action": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Edwards, Chuck [R-NC-11]",
+      "sponsor_party": "R",
+      "sponsor_state": "NC",
+      "url": "https://api.congress.gov/v3/bill/119/hres/711?format=json"
+    },
+    {
       "id": "HRES.730",
       "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
       "date": "2025-09-17",
@@ -14088,6 +14024,42 @@
       "url": "https://api.congress.gov/v3/bill/119/hres/730?format=json"
     },
     {
+      "id": "HRES.574",
+      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
+      "date": "2025-07-10",
+      "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Rulli, Michael A. [R-OH-6]",
+      "sponsor_party": "R",
+      "sponsor_state": "OH",
+      "url": "https://api.congress.gov/v3/bill/119/hres/574?format=json"
+    },
+    {
+      "id": "HRES.851",
+      "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
+      "date": "2025-10-31",
+      "latest_action": "Referred to the House Committee on Education and Workforce.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+      "sponsor_party": "R",
+      "sponsor_state": "IA",
+      "url": "https://api.congress.gov/v3/bill/119/hres/851?format=json"
+    },
+    {
+      "id": "HR.8957",
+      "title": "American Reserve Modernization Act of 2026",
+      "date": "2026-11-24",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 789.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Begich, Nicholas J. [R-AK-At Large]",
+      "sponsor_party": "R",
+      "sponsor_state": "AK",
+      "url": "https://api.congress.gov/v3/bill/119/hr/8957?format=json"
+    },
+    {
       "id": "HR.2032",
       "title": "BITCOIN Act of 2025",
       "date": "2025-03-11",
@@ -14098,6 +14070,18 @@
       "sponsor_party": "R",
       "sponsor_state": "AK",
       "url": "https://api.congress.gov/v3/bill/119/hr/2032?format=json"
+    },
+    {
+      "id": "HR.3633",
+      "title": "Digital Asset Market Clarity Act",
+      "date": "2026-09-15",
+      "latest_action": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
+      "status": "reported_from_committee",
+      "chamber": "Senate",
+      "sponsor": "Rep. Hill, J. French [R-AR-2]",
+      "sponsor_party": "R",
+      "sponsor_state": "AR",
+      "url": "https://api.congress.gov/v3/bill/119/hr/3633?format=json"
     },
     {
       "id": "HR.1493",
@@ -14329,7 +14313,7 @@
     }
   ],
   "bills_upcoming": {
-    "fetched_at": "2026-12-05T13:59:53.443531+00:00",
+    "fetched_at": "2026-12-06T14:31:02.874975+00:00",
     "house_bills": [],
     "senate_bills": [
       {
